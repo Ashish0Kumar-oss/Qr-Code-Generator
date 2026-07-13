@@ -1,0 +1,6 @@
+{
+  "name": "Luma Labs QR Code Generator",
+  "description": "A premium, professional, minimal, and fully responsive QR Code Generator supporting URLs, text, email, phone numbers, WiFi, SMS, locations, and more. Built by Luma Labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
